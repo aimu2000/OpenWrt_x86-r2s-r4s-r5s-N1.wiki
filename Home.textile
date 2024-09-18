@@ -1,6 +1,7 @@
 Welcome to the OpenWrt_x86-r2s-r4s-r5s-N1 wiki!
 
 
+
 Generic x86/64
 Generic x86/64
 电视盒子全系列 / N1
